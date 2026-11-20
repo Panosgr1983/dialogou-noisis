@@ -2,8 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Phone, Mail, MapPin, Clock, Send, Loader2 } from "lucide-react";
 import { SITE } from "@/lib/site";
-import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
+
+// FormSubmit AJAX — no backend, no API key (AION standard: forms → info@aionweb.gr)
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/info@aionweb.gr";
 
 const TITLE = `Επικοινωνία — Ψυχολόγος Γαλάτσι | ${SITE.name}`;
 const DESCRIPTION =
@@ -36,19 +38,31 @@ function ContactPage() {
     setLoading(true);
     const form = e.currentTarget;
     const fd = new FormData(form);
+    if (String(fd.get("_honey") ?? "")) {
+      setLoading(false); // bot
+      return;
+    }
     const payload = {
       name: String(fd.get("name") ?? "").trim(),
       phone: String(fd.get("phone") ?? "").trim(),
       email: String(fd.get("email") ?? "").trim(),
-      message: String(fd.get("message") ?? "").trim() || null,
+      message: String(fd.get("message") ?? "").trim(),
+      _subject: `Νέο αίτημα ραντεβού — ${SITE.name}`,
     };
-    const { error } = await supabase.from("inquiries").insert(payload);
-    setLoading(false);
-    if (error) {
-      console.error("Inquiry insert failed", error);
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ ...payload, _template: "table", _captcha: "false" }),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    } catch (err) {
+      console.error("Inquiry submit failed", err);
+      setLoading(false);
       toast.error("Κάτι πήγε στραβά. Δοκιμάστε ξανά ή καλέστε μας.");
       return;
     }
+    setLoading(false);
     setSubmitted(true);
     form.reset();
   }
@@ -158,6 +172,14 @@ function ContactPage() {
               </div>
             ) : (
               <form onSubmit={onSubmit} className="mt-6 grid gap-4">
+                <input
+                  type="text"
+                  name="_honey"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  className="hidden"
+                />
                 <div className="grid gap-4 sm:grid-cols-2">
                   <Field label="Όνομα *" name="name" required />
                   <Field label="Τηλέφωνο *" name="phone" type="tel" required />
