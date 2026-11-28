@@ -157,7 +157,7 @@ config: `vite.config.ts`, `src/server.ts`, `src/start.ts`, `tsconfig.json`
 | `/as-sxoliasoume`       | `as-sxoliasoume/index.tsx` | Blog «Ας σχολιάσουμε» (data: `src/lib/blog.ts`)         |
 | `/as-sxoliasoume/$slug` | `as-sxoliasoume/$slug.tsx` | Άρθρο                                                   |
 | `/contact`              | `contact.tsx`              | Στοιχεία, χάρτης, φόρμα → Supabase `inquiries`          |
-| `/seminaria`            | `seminaria.tsx`            | Σεμινάρια (στο Header nav)                              |
+| `/seminaria`            | `seminaria.tsx`            | Native landing «Γονέας στην Πράξη» + CTA στο seminar    |
 | `/privacy`              | `privacy.tsx`              | Πολιτική απορρήτου                                      |
 | `/terms`                | `terms.tsx`                | Όροι χρήσης                                             |
 | `/sitemap.xml`          | `sitemap[.]xml.ts`         | Sitemap (server handler)                                |
@@ -230,3 +230,6 @@ Live checks:
 - **2026-11-28** — Σεμινάριο: canonical στο `https://goneas-stin-praxi.vercel.app` (νέο, με posters
   και φωτογραφία Εύης), τοπικό sync στο `a2b9e57`. Αποσύρθηκε το παλιό `dialogounoisis`
   (Vercel delete, GitHub archive, local delete).
+- **2026-11-28** — `/seminaria`: αντικατάσταση της γενικής σελίδας με native landing «Γονέας στην
+  Πράξη» (posters, πρόγραμμα, τι παίρνεις, πρακτικά, CTA) προς το seminar
+  (`https://goneas-stin-praxi.vercel.app/#eggrafi`).
