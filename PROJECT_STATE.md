@@ -16,8 +16,10 @@
 - **Canonical URL:** https://dialogou-noisis.vercel.app (canonical/OG/sitemap δείχνουν εδώ).
 - **Προηγούμενες εκδόσεις:** διαγράφηκαν από Vercel και από τους τοπικούς φακέλους (2026-11-28).
   Τα αντίστοιχα GitHub repos παραμένουν archived/read-only ως backup (απόφαση 2026-11-28).
-- **Σεμινάριο:** `aionweb-dialogounoisis` (GitHub) / `dialogounoisis` (Vercel, https://dialogounoisis.vercel.app)
-  παραμένει **ενεργό** και ξεχωριστό.
+- **Σεμινάριο:** `aionweb-goneas-stin-praxi` (GitHub) / `goneas-stin-praxi` (Vercel,
+  https://goneas-stin-praxi.vercel.app) — **ενεργό** και ξεχωριστό από το κύριο site.
+  Το παλιό `aionweb-dialogounoisis` / `dialogounoisis` έχει **αποσυρθεί** (GitHub archived,
+  Vercel project και τοπικός φάκελος διαγράφηκαν).
 
 ---
 
@@ -66,6 +68,15 @@
 - `archive-thought-path-pro-2`
 
 Απόφαση 2026-11-28: παραμένουν ως archived/read-only backup (δεν ζητήθηκε διαγραφή).
+
+### 3.4 Σεμινάριο — νέο canonical (2026-11-28)
+
+- **Ενεργό:** `goneas-stin-praxi` → https://goneas-stin-praxi.vercel.app
+- GitHub: `Panosgr1983/aionweb-goneas-stin-praxi` (`main` @ `a2b9e57`)
+- Τοπικό: `~/aionweb-goneas-stin-praxi` (συγχρονισμένο)
+- Περιεχόμενο: posters 1–4, φωτογραφία Εύης, logos v2, design upgrade, ενότητα «Δες τι θα πάρεις».
+- **Αποσύρθηκε το παλιό:** Vercel project `dialogounoisis` διαγράφηκε (404), GitHub
+  `aionweb-dialogounoisis` archived, τοπικός φάκελος διαγράφηκε.
 
 ---
 
@@ -200,8 +211,9 @@ npm run dev
 
 Live checks:
 
-- https://dialogou-noisis.vercel.app (200) — canonical
-- https://dialogounoisis.vercel.app (200) — σεμινάριο
+- https://dialogou-noisis.vercel.app (200) — canonical κύριο site
+- https://goneas-stin-praxi.vercel.app (200) — canonical σεμινάριο
+- https://dialogounoisis.vercel.app (404) — παλιό σεμινάριο, αποσυρμένο
 - Παλιά URLs (`dialogounoisis-v1/v2/v3`, `thought-path-pro`, `thought-path-pro-2`,
   `thought-path-pro-main`) → **404**
 
@@ -215,3 +227,6 @@ Live checks:
   έκδοση (commit `05b6329`) και deploy. Καθαρισμός: οριστική διαγραφή παλιών Vercel projects και
   τοπικών φακέλων, αφαίρεση alias `thought-path-pro-main`, canonical μόνο το
   `https://dialogou-noisis.vercel.app`. Τα GitHub archived repos παραμένουν read-only ως backup.
+- **2026-11-28** — Σεμινάριο: canonical στο `https://goneas-stin-praxi.vercel.app` (νέο, με posters
+  και φωτογραφία Εύης), τοπικό sync στο `a2b9e57`. Αποσύρθηκε το παλιό `dialogounoisis`
+  (Vercel delete, GitHub archive, local delete).
