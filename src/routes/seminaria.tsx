@@ -1,6 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { GraduationCap, Mail, Phone, ArrowRight, Check } from "lucide-react";
 import { SITE } from "@/lib/site";
+import { FadeSlideshow } from "@/components/FadeSlideshow";
+
+const SEMINAR_POSTERS = [
+  { src: "/seminaria/goneas-poster-1.jpg", alt: "Γονέας στην Πράξη — αφίσα σεμιναρίου" },
+  { src: "/seminaria/goneas-poster-2.jpg", alt: "Γονέας στην Πράξη — αφίσα σεμιναρίου (2η εκδοχή)" },
+];
 
 const TITLE = `Σεμινάρια — Εκπαιδευτικά Προγράμματα | ${SITE.name}`;
 const DESCRIPTION =
@@ -69,6 +75,17 @@ function SeminariaPage() {
             <h2 className="font-serif text-3xl tracking-tight text-ink md:text-4xl">
               Εκπαιδευτικά Σεμινάρια
             </h2>
+
+            {/* Εναλλασσόμενη αφίσα σεμιναρίου (fade in/out) */}
+            <div className="mt-7">
+              <FadeSlideshow
+                images={SEMINAR_POSTERS}
+                alt="Γονέας στην Πράξη — βιωματικό σεμινάριο για τη συνειδητή γονεϊκότητα"
+                intervalMs={5500}
+                className="mx-auto max-w-[560px] shadow-[0_2px_6px_rgba(11,16,32,0.07),0_24px_56px_-24px_rgba(11,16,32,0.35)]"
+              />
+            </div>
+
             <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
               Το κέντρο μας προσφέρει ένα ευρύ φάσμα εκπαιδευτικών σεμιναρίων που στοχεύουν στην
               προσωπική και επαγγελματική ανάπτυξη. Τα σεμινάρια απευθύνονται σε ιδιώτες,
