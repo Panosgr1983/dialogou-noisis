@@ -1,7 +1,7 @@
 # Διά… Λόγου Νόησις — Αναφορά Κατάστασης Έργου (Agent Handoff)
 
-> Τελευταία ενημέρωση: **2026-11-14**
-> Βάση κώδικα: `main` @ `492cafc` + αυτή η αναφορά
+> Τελευταία ενημέρωση: **2026-11-28**
+> Canonical: **https://dialogou-noisis.vercel.app**
 > Ιδιοκτήτης: Panosgr1983
 
 Το έγγραφο είναι η **ενιαία πηγή αλήθειας** για την κατάσταση του project.
@@ -11,81 +11,67 @@
 
 ## 1. Σύνοψη
 
-- **Ενεργό project:** `dialogou-noisis` (πρώην `thought-path-pro` / `thought-path-pro-main`).
+- **Ενεργό project:** `dialogou-noisis`
 - **Stack:** React + TanStack Start (SSR) + Vite + Tailwind CSS v4 + Radix UI + Supabase, με Nitro preset `vercel`.
-- **Ζωντανό site:** https://dialogou-noisis.vercel.app
-- **Custom domain στο code (`SITE.url`):** `https://dialogounoisis.gr` — **δεν επιλύεται ακόμη** (βλ. §6.1).
-- Όλες οι παλιές εκδόσεις έχουν μπει σε **archive** (GitHub read-only, Vercel με πρόθεμα `archive-`).
-  **Μην ανοίγεις/επεξεργάζεσαι παλιά αντίγραφα.** Δούλευε μόνο στο `dialogou-noisis`.
+- **Canonical URL:** https://dialogou-noisis.vercel.app (canonical/OG/sitemap δείχνουν εδώ).
+- **Προηγούμενες εκδόσεις:** διαγράφηκαν από Vercel και από τους τοπικούς φακέλους (2026-11-28).
+  Τα αντίστοιχα GitHub repos είναι archived/read-only και αναμένεται οριστική διαγραφή (βλ. §3).
+- **Σεμινάριο:** `aionweb-dialogounoisis` (GitHub) / `dialogounoisis` (Vercel, https://dialogounoisis.vercel.app)
+  παραμένει **ενεργό** και ξεχωριστό.
 
 ---
 
-## 2. Κανόνας: ένα ενεργό project
+## 2. Canonical project
 
-| Πεδίο | Τιμή |
-|---|---|
-| GitHub repo | `Panosgr1983/dialogou-noisis` (public) |
-| Default branch | `main` |
-| Vercel project | `dialogou-noisis` |
-| Vercel production URL | https://dialogou-noisis.vercel.app |
-| Παλιό Vercel alias (κρατείται) | https://thought-path-pro-main.vercel.app |
-| Τοπικός φάκελος | `~/dialogou-noisis` |
-| Vercel project id | `prj_7i02OSDxvAOZKYSHrglj7UIJdtCF` |
-| Vercel org/team | `team_vck7h7tKweIHIuocUbu7fKQw` |
+| Πεδίο                      | Τιμή                                   |
+| -------------------------- | -------------------------------------- |
+| GitHub repo                | `Panosgr1983/dialogou-noisis` (public) |
+| Default branch             | `main`                                 |
+| Vercel project             | `dialogou-noisis`                      |
+| Canonical / production URL | https://dialogou-noisis.vercel.app     |
+| Τοπικός φάκελος            | `~/dialogou-noisis`                    |
+| Vercel project id          | `prj_7i02OSDxvAOZKYSHrglj7UIJdtCF`     |
+| Vercel org/team            | `team_vck7h7tKweIHIuocUbu7fKQw`        |
 
 Υπάρχει και remote branch `origin/work` — **δεν** είναι ενεργή. Η εργασία γίνεται στο `main`.
 
 ---
 
-## 3. Ιστορικό μετονομασιών & archive (2026-11-14)
+## 3. Ιστορικό καθαρισμού (2026-11-28)
 
-### 3.1 GitHub
+### 3.1 Vercel — διαγράφηκαν οριστικά
 
-| Νέα ονομασία | Παλιά ονομασία | Κατάσταση |
-|---|---|---|
-| `dialogou-noisis` | `thought-path-pro` | **ΕΝΕΡΓΟ** |
-| `archive-dialogounoisis` | `dialogounoisis` | archived (read-only) |
-| `archive-dialogounoisis-v1` | `dialogounoisis-v1` | archived |
-| `archive-dialogounoisis-v2` | `dialogounoisis-v2` | archived |
-| `archive-dialogounoisis-v3` | `dialogounoisis-v3` | archived |
-| `archive-thought-path-pro-2` | `thought-path-pro-2` | archived |
-| `aionweb-dialogounoisis` | — | **ΕΝΕΡΓΟ** (σεμινάριο «Γονέας στην Πράξη») |
+- `archive-dialogounoisis-v1` → `dialogounoisis-v1.vercel.app` (404)
+- `archive-dialogounoisis-v2` → `dialogounoisis-v2.vercel.app` (404)
+- `archive-dialogounoisis-v3` → `dialogounoisis-v3.vercel.app` (404)
+- `archive-thought-path-pro` → `thought-path-pro.vercel.app` (404)
+- `archive-thought-path-pro-2` → `thought-path-pro-2.vercel.app` (404)
 
-### 3.2 Vercel
+Αφαιρέθηκε επίσης το παλιό alias `thought-path-pro-main.vercel.app` από το ενεργό project (404).
+Μοναδικό domain του `dialogou-noisis`: `dialogou-noisis.vercel.app`.
 
-| Νέο project | Παλιό project | Σημείωση |
-|---|---|---|
-| `dialogou-noisis` | `thought-path-pro-main` | **ΕΝΕΡΓΟ**, domain `dialogou-noisis.vercel.app` |
-| `archive-dialogounoisis-v1` | `dialogounoisis-v1` | archive |
-| `archive-dialogounoisis-v2` | `dialogounoisis-v2` | archive |
-| `archive-dialogounoisis-v3` | `dialogounoisis-v3` | archive |
-| `archive-thought-path-pro` | `thought-path-pro` | archive (παλιό deploy) |
-| `archive-thought-path-pro-2` | `thought-path-pro-2` | archive |
-| `dialogounoisis` | — | **ΕΝΕΡΓΟ** (σεμινάριο, `dialogounoisis.vercel.app`) |
+### 3.2 Τοπικοί φάκελοι — διαγράφηκαν
 
-Σημείωση: το Vercel δεν έχει native «archive». Χρησιμοποιείται σύμβαση ονόματος `archive-*`. Τα παλιά
-`*.vercel.app` URLs παραμένουν προσβάσιμα.
+`~/archive-dialogounoisis`, `~/archive-dialogounoisis-v1`, `~/archive-dialogounoisis-v2`,
+`~/archive-dialogounoisis-v3`, `~/archive-thought-path-pro-2`, `~/archive-thought-path-pro-2-main`.
 
-### 3.3 Τοπικοί φάκελοι (home directory)
+### 3.3 GitHub — archived, προς οριστική διαγραφή
 
-| Φάκελος | Ρόλος |
-|---|---|
-| `~/dialogou-noisis` | **ΕΝΕΡΓΟ** |
-| `~/archive-dialogounoisis` | παλιό Astro base |
-| `~/archive-dialogounoisis-v1` | παλιό |
-| `~/archive-dialogounoisis-v2` | παλιό Astro (η πρώτη έκδοση που ανοίξαμε) |
-| `~/archive-dialogounoisis-v3` | παλιό Vite |
-| `~/archive-thought-path-pro-2` | παλιά εναλλακτική έκδοση |
-| `~/archive-thought-path-pro-2-main` | αντίγραφο παλιάς εναλλακτικής |
-| `~/aionweb-dialogounoisis` | **ΕΝΕΡΓΟ** (σεμινάριο) |
+Τα παρακάτω παραμένουν προσωρινά read-only. Η οριστική διαγραφή απαιτεί scope `delete_repo`:
 
-Τα αντίγραφα στον `~/Downloads` είναι backups και **δεν** συντηρούνται.
+- `archive-dialogounoisis`
+- `archive-dialogounoisis-v1`
+- `archive-dialogounoisis-v2`
+- `archive-dialogounoisis-v3`
+- `archive-thought-path-pro-2`
+
+Ενεργοποίηση: `gh auth refresh -h github.com -s delete_repo` και μετά `gh repo delete <repo> --yes`.
 
 ---
 
-## 4. Οδηγίες για τον agent (τι να κάνεις τοπικά)
+## 4. Οδηγίες για τον agent
 
-1. **Μη δουλέψεις σε παλιό φάκελο.** Αν βρίσκεσαι σε `archive-*`, άλλαξε στο ενεργό repo:
+1. **Δούλευε μόνο στο ενεργό repo:**
 
    ```bash
    cd ~/dialogou-noisis
@@ -109,8 +95,7 @@
    npm run lint
    ```
 
-4. **Environment variables (δεν υπάρχουν στο repo):** το `.env` είναι gitignored και δεν υπάρχει
-   `.env.example`. Απαιτούνται τα εξής ονόματα (οι τιμές δίνονται χωριστά, ποτέ στο git):
+4. **Environment variables:** το `.env` είναι gitignored. Ονόματα (χωρίς τιμές) στο `.env.example`:
 
    ```
    SUPABASE_URL
@@ -122,11 +107,16 @@
 
    Χωρίς αυτά, η φόρμα επικοινωνίας (`/contact`) πετάει σφάλμα κατά την αρχικοποίηση του Supabase client.
 
-5. **Κανόνες ασφάλειας:** μην κάνεις commit `.env`, `.vercel/`, `node_modules/`, `dist/`.
-   Το `.vercel/project.json` δείχνει στο project `dialogou-noisis` (projectId/orgId όπως §2).
+5. **Deploy (προσοχή):** το Vercel project **δεν** είναι συνδεδεμένο με Git. Το `git push` **δεν** κάνει deploy.
+   Production deploy μόνο με:
 
-6. **Deploy:** το project είναι συνδεδεμένο με Vercel (`Nitro preset: vercel`). Κάθε push στο `main`
-   κάνει production deploy. Χειροκίνητα: `vercel --prod` (μέσα στο `~/dialogou-noisis`).
+   ```bash
+   npm run deploy:boa
+   # = npm run build && node scripts/boa.mjs && vercel deploy --prebuilt --prod --yes
+   ```
+
+6. **Ασφάλεια:** μην κάνεις commit `.env`, `.vercel/`, `node_modules/`, `dist/`.
+   Το `.vercel/project.json` δείχνει στο project `dialogou-noisis`.
 
 ---
 
@@ -138,42 +128,41 @@
 - React 19 + TypeScript + Vite 7
 - Tailwind CSS v4 (`@tailwindcss/vite`), Radix UI primitives
 - Supabase (`@supabase/supabase-js`) για τη φόρμα επικοινωνίας
-- Nitro (`preset: "vercel"`) για deployment
+- Nitro (`preset: "vercel"`) + BOA build script (`scripts/boa.mjs`) για deployment
 - Fonts: `@fontsource-variable/fraunces`, `@fontsource-variable/inter`
 
 config: `vite.config.ts`, `src/server.ts`, `src/start.ts`, `tsconfig.json`
 
 ### 5.2 Routes (`src/routes/`)
 
-| Route | Αρχείο | Περιεχόμενο |
-|---|---|---|
-| `/` | `index.tsx` | Hero, intro letter, υπηρεσίες, bio preview, testimonials, FAQ, CTA |
-| `/ypiresies` | `ypiresies.index.tsx` | Λίστα υπηρεσιών (Header link) — data από `src/lib/ypiresies-data.ts` |
-| `/ypiresies/$serviceId` | `ypiresies.$serviceId.tsx` | Σελίδα υπηρεσίας (id-based) |
-| `/services` | `services/index.tsx` | Λίστα υπηρεσιών (Footer/συνδέσεις) — data από `src/lib/site.ts` |
-| `/services/$slug` | `services/$slug.tsx` | Σελίδα υπηρεσίας (slug-based) |
-| `/viografiko` | `viografiko.tsx` | Βιογραφικό Ευδοκίας Τίντζη-Σαββιδάκη |
-| `/as-sxoliasoume` | `as-sxoliasoume/index.tsx` | Blog «Ας σχολιάσουμε» (data: `src/lib/blog.ts`) |
-| `/as-sxoliasoume/$slug` | `as-sxoliasoume/$slug.tsx` | Άρθρο |
-| `/contact` | `contact.tsx` | Στοιχεία, χάρτης, φόρμα → Supabase `inquiries` |
-| `/seminaria` | `seminaria.tsx` | Σελίδες σεμιναρίων (δεν είναι στο Header nav) |
-| `/privacy` | `privacy.tsx` | Πολιτική απορρήτου |
-| `/terms` | `terms.tsx` | Όροι χρήσης |
-| `/sitemap.xml` | `sitemap[.]xml.ts` | Sitemap (server handler) |
+| Route                   | Αρχείο                     | Περιεχόμενο                                             |
+| ----------------------- | -------------------------- | ------------------------------------------------------- |
+| `/`                     | `index.tsx`                | Hero, intro letter, bio preview, testimonials, FAQ, CTA |
+| `/services`             | `services/index.tsx`       | Λίστα υπηρεσιών — data από `src/lib/site.ts`            |
+| `/services/$slug`       | `services/$slug.tsx`       | Σελίδα υπηρεσίας (slug-based)                           |
+| `/ypiresies`            | `ypiresies.index.tsx`      | **301 → `/services`**                                   |
+| `/ypiresies/$serviceId` | `ypiresies.$serviceId.tsx` | **301 → `/services/$slug`** (id→slug mapping)           |
+| `/viografiko`           | `viografiko.tsx`           | Βιογραφικό Ευδοκίας Τίντζη-Σαββιδάκη                    |
+| `/as-sxoliasoume`       | `as-sxoliasoume/index.tsx` | Blog «Ας σχολιάσουμε» (data: `src/lib/blog.ts`)         |
+| `/as-sxoliasoume/$slug` | `as-sxoliasoume/$slug.tsx` | Άρθρο                                                   |
+| `/contact`              | `contact.tsx`              | Στοιχεία, χάρτης, φόρμα → Supabase `inquiries`          |
+| `/seminaria`            | `seminaria.tsx`            | Σεμινάρια (στο Header nav)                              |
+| `/privacy`              | `privacy.tsx`              | Πολιτική απορρήτου                                      |
+| `/terms`                | `terms.tsx`                | Όροι χρήσης                                             |
+| `/sitemap.xml`          | `sitemap[.]xml.ts`         | Sitemap (server handler)                                |
 
 Layout: `src/routes/__root.tsx` (Header, Footer, StickyMobileCTA, Toaster, 404/error components).
+Header nav: Αρχική, Υπηρεσίες (`/services`), Σεμινάρια, Βιογραφικό, Ας σχολιάσουμε + CTA Επικοινωνία.
 Δεν υπάρχει route `/epikoinonia` — η επικοινωνία είναι `/contact`.
 
 ### 5.3 Δεδομένα περιεχομένου
 
 - `src/lib/site.ts` — `SITE` (όνομα, διεύθυνση Δήλου 2, Γαλάτσι 11147, τηλέφωνα, emails, ωράριο,
-  rating) και `SERVICES` (10 υπηρεσίες, slugs). Χρησιμοποιείται από `/services`, sitemap, sections.
-- `src/lib/ypiresies-data.ts` — **δεύτερο** catalog υπηρεσιών (10 υπηρεσίες, ids) για το `/ypiresies`.
-- `src/lib/blog.ts` — `BLOG_TITLE = "Ας σχολιάσουμε"` και `POSTS` (2 άρθρα: `goneis`, `paidia`,
-  `date: null`).
-- `src/lib/error-capture.ts`, `src/lib/error-page.ts` — error handling.
-- Assets: `src/assets/hero-portrait.png`, `about-portrait.png`, `logo.png`, `paidia.png`, `goneis.png`,
-  `service-hero-bg.jpg`.
+  rating) και το ενιαίο `SERVICES` catalog (slugs). Χρησιμοποιείται από `/services`, sitemap, sections.
+- `src/lib/ypiresies-data.ts` — ids για το 301 mapping των παλιών `/ypiresies/*` → `/services/*`.
+- `src/lib/blog.ts` — `BLOG_TITLE = "Ας σχολιάσουμε"` και `POSTS` (2 άρθρα: `goneis`, `paidia`, `date: null`).
+- Assets: `src/assets/hero-portrait.png`, `about-portrait.png` (παλιά πορτρέτα, επαναφέρθηκαν 2026-11-28),
+  `logo.png`, `paidia.png`, `goneis.png`, `service-hero-bg.jpg`.
 
 ### 5.4 Supabase
 
@@ -184,37 +173,13 @@ Layout: `src/routes/__root.tsx` (Header, Footer, StickyMobileCTA, Toaster, 404/e
 
 ---
 
-## 6. Γνωστά θέματα / εκκρεμότητες (προτεραιότητα)
+## 6. Εκκρεμότητες
 
-### 6.1 Custom domain δεν επιλύεται (ΥΨΗΛΗ)
-- `src/lib/site.ts:23` → `url: "https://dialogounoisis.gr"`.
-- Το `dialogounoisis.gr` εμφανίζεται στο Vercel account ως «Third Party» αλλά **δεν έχει DNS A/CNAME**
-  και δεν resolves· τα canonical/OG/sitemap δείχνουν σε μη ενεργό domain.
-- Ενέργειες: είτε σύνδεση DNS/nameservers στο Vercel project `dialogou-noisis`, είτε προσωρινή αλλαγή
-  του `SITE.url` στο `https://dialogou-noisis.vercel.app`.
-
-### 6.2 Διπλό catalog υπηρεσιών (ΥΨΗΛΗ)
-- `/ypiresies` χρησιμοποιεί `src/lib/ypiresies-data.ts` (ids: `symvouleutiki`, `zeugous`, …).
-- `/services` χρησιμοποιεί `src/lib/site.ts` (slugs: `symvouleftiki-psychotherapeia`, …).
-- Header → `/ypiresies`, Footer/Hero/ServicesPreview → `/services`. Ίδιες έννοιες, διαφορετικά URLs/data.
-- Απόφαση: ενοποίηση σε ένα catalog και redirects 301 από το ένα set στο άλλο.
-
-### 6.3 Sitemap ασυνέπεια (ΜΕΣΗ)
-- `src/routes/sitemap[.]xml.ts` δηλώνει `/services` + `/services/<slug>` αλλά **όχι** `/ypiresies`.
-- Δεν περιλαμβάνει `/seminaria` ούτε τα blog posts `/as-sxoliasoume/<slug>`.
-
-### 6.4 `/seminaria` εκτός navigation (ΧΑΜΗΛΗ)
-- Υπάρχει route `src/routes/seminaria.tsx` αλλά δεν είναι στο Header nav ούτε στο sitemap.
-
-### 6.5 Blog χωρίς ημερομηνίες (ΧΑΜΗΛΗ)
-- `src/lib/blog.ts`: `date: null` και για τα 2 posts — η λίστα δεν εμφανίζει ημερομηνία.
-
-### 6.6 Λείπει `.env.example` (ΜΕΣΗ)
-- Δημιουργία `.env.example` με τα ονόματα της §4 (χωρίς τιμές).
-
-### 6.7 Δεν υπάρχει README (ΧΑΜΗΛΗ)
-- Αυτό το `PROJECT_STATE.md` λειτουργεί ως τεκμηρίωση. Προαιρετικά προστίθεται σύντομο `README.md`
-  που παραπέμπει εδώ.
+1. **Οριστική διαγραφή GitHub archived repos** (§3.3) — απαιτεί `delete_repo` scope.
+2. **Blog dates:** `src/lib/blog.ts` → `date: null` και για τα 2 posts.
+3. **Custom domain:** το `dialogounoisis.gr` **δεν** χρησιμοποιείται. Αν χρειαστεί, σύνδεση DNS στο
+   Vercel και `VITE_SITE_URL=https://dialogounoisis.gr`· αλλιώς canonical μένει το Vercel URL.
+4. **Deploy:** δεν γίνεται από `git push` — χρησιμοποίησε `npm run deploy:boa`.
 
 ---
 
@@ -227,61 +192,26 @@ git status                          # clean
 npm install
 npm run lint
 npm run build
-
 npm run dev
 # Έλεγχος routes (200):
-#   /  /ypiresies  /services  /viografiko  /as-sxoliasoume  /contact  /seminaria
-#   /privacy  /terms  /sitemap.xml  /services/<slug>  /ypiresies/<id>
+#   /  /services  /viografiko  /as-sxoliasoume  /contact  /seminaria
+#   /privacy  /terms  /sitemap.xml  /services/<slug>
 ```
 
 Live checks:
-- https://dialogou-noisis.vercel.app (200)
-- https://thought-path-pro-main.vercel.app (παλιό alias, 200)
-- `dialogounoisis.gr` (επί του παρόντος δεν resolves — §6.1)
+
+- https://dialogou-noisis.vercel.app (200) — canonical
+- https://dialogounoisis.vercel.app (200) — σεμινάριο
+- Παλιά URLs (`dialogounoisis-v1/v2/v3`, `thought-path-pro`, `thought-path-pro-2`,
+  `thought-path-pro-main`) → **404**
 
 ---
 
 ## 8. Changelog
 
-- **2026-11-14** — Καθιέρωση `dialogou-noisis` ως μοναδικού ενεργού project. Μετονομασία
-  `thought-path-pro` → `dialogou-noisis` (GitHub) και `thought-path-pro-main` → `dialogou-noisis`
-  (Vercel). Archive όλων των παλιών εκδόσεων σε GitHub (read-only) και Vercel (`archive-*`).
-  Προσθήκη domain `dialogou-noisis.vercel.app`. Μετονομασία τοπικών φακέλων. Δημιουργία αυτής της αναφοράς.
-
----
-
-## 9. Ενημέρωση 2026-11-14 (από Jarvis) — τι βρήκα στην πράξη
-
-### 9.1 Το push ΔΕΝ κάνει deploy
-Το Vercel project **δεν είναι συνδεδεμένο με Git**. Το τελευταίο production deployment
-πριν από σήμερα ήταν το `dpl_2AxZ5GM2…` (2026-09-09). Άρα:
-
-- `git push origin main` → **κανένα** deploy.
-- Χρειάζεται `vercel deploy --prod` ή ενεργοποίηση `vercel git connect`.
-
-### 9.2 Το CLI deploy αυτή τη στιγμή βγαίνει 404
-Δοκιμάστηκε `vercel deploy --prod` με το τρέχον repo (TanStack Start 1.168.60):
-
-- Το build ολοκληρώνεται («Build Completed in /vercel/output»), το deployment γίνεται READY,
-  αλλά **όλες οι διαδρομές επιστρέφουν 404** (`x-vercel-error: NOT_FOUND`, body 79 bytes).
-- Άρα το output δεν παράγει σωστό routing config για το framework preset `tanstack-start`.
-- **Έγινε rollback** στο `dpl_2AxZ5GM2…` — το site είναι ξανά ζωντανό (200).
-
-**Επόμενο βήμα (απαιτεί απόφαση):**
-1. `vercel git connect` ώστε τα builds να γίνονται από το Vercel με το σωστό preset, **ή**
-2. αλλαγή framework preset σε *Other* + `outputDirectory` και χειροκίνητο BOA build, **ή**
-3. `vercel deploy --prod` με παλαιότερη έκδοση TanStack Start (1.167.x) που είχε δουλέψει.
-
-### 9.3 Τι άλλαξε στο repo (main @ 9b9d4e4)
-- §6.2 **ένα catalog**: `/ypiresies` → 301 → `/services` (με mapping ids→slugs).
-- §6.4 `/seminaria` στο Header nav.
-- §6.3 sitemap: + `/seminaria`, + `/as-sxoliasoume/<slug>` (από `POSTS`).
-- §6.1 `SITE.url`: env-based (`VITE_SITE_URL`), default `https://dialogou-noisis.vercel.app`
-  μέχρι να δεθεί το `dialogounoisis.gr` (το DNS δεν επιλύεται).
-- §6.6 `.env.example` + `README.md` + `.gitattributes` (LF, γιατί τα CRLF έσπαγαν το lint).
-- Αναβάθμιση `@tanstack/react-start` 1.168.50 → 1.168.60 (CVE-2026-102989 XSS block στο deploy).
-- `npm run lint`: 0 errors (6 προϋπάρχοντα warnings) · `npm run build`: OK.
-
-### 9.4 Δεν έγιναν
-- §6.5 blog dates: παραμένουν `null` (απόφαση περιεχομένου, όχι κώδικα).
-- Deploy των παραπάνω: **δεν είναι live** μέχρι να λυθεί το 9.2.
+- **2026-11-14** — Καθιέρωση `dialogou-noisis` ως μοναδικού ενεργού project. Μετονομασίες και
+  προσωρινό archive παλιών εκδόσεων. Δημιουργία αυτής της αναφοράς.
+- **2026-11-28** — Επαναφορά παλιών πορτρέτων (`hero-portrait`, `about-portrait`) από την παλιά
+  έκδοση (commit `05b6329`) και deploy. Καθαρισμός: οριστική διαγραφή παλιών Vercel projects και
+  τοπικών φακέλων, αφαίρεση alias `thought-path-pro-main`, canonical μόνο το
+  `https://dialogou-noisis.vercel.app`. Τα GitHub archived repos παραμένουν προς διαγραφή.
