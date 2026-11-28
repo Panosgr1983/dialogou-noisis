@@ -15,7 +15,7 @@
 - **Stack:** React + TanStack Start (SSR) + Vite + Tailwind CSS v4 + Radix UI + Supabase, με Nitro preset `vercel`.
 - **Canonical URL:** https://dialogou-noisis.vercel.app (canonical/OG/sitemap δείχνουν εδώ).
 - **Προηγούμενες εκδόσεις:** διαγράφηκαν από Vercel και από τους τοπικούς φακέλους (2026-11-28).
-  Τα αντίστοιχα GitHub repos είναι archived/read-only και αναμένεται οριστική διαγραφή (βλ. §3).
+  Τα αντίστοιχα GitHub repos παραμένουν archived/read-only ως backup (απόφαση 2026-11-28).
 - **Σεμινάριο:** `aionweb-dialogounoisis` (GitHub) / `dialogounoisis` (Vercel, https://dialogounoisis.vercel.app)
   παραμένει **ενεργό** και ξεχωριστό.
 
@@ -55,9 +55,9 @@
 `~/archive-dialogounoisis`, `~/archive-dialogounoisis-v1`, `~/archive-dialogounoisis-v2`,
 `~/archive-dialogounoisis-v3`, `~/archive-thought-path-pro-2`, `~/archive-thought-path-pro-2-main`.
 
-### 3.3 GitHub — archived, προς οριστική διαγραφή
+### 3.3 GitHub — archived (παραμένουν ως backup)
 
-Τα παρακάτω παραμένουν προσωρινά read-only. Η οριστική διαγραφή απαιτεί scope `delete_repo`:
+Τα παρακάτω παραμένουν read-only ως backup και **δεν** διαγράφονται:
 
 - `archive-dialogounoisis`
 - `archive-dialogounoisis-v1`
@@ -65,7 +65,7 @@
 - `archive-dialogounoisis-v3`
 - `archive-thought-path-pro-2`
 
-Ενεργοποίηση: `gh auth refresh -h github.com -s delete_repo` και μετά `gh repo delete <repo> --yes`.
+Απόφαση 2026-11-28: παραμένουν ως archived/read-only backup (δεν ζητήθηκε διαγραφή).
 
 ---
 
@@ -175,7 +175,7 @@ Header nav: Αρχική, Υπηρεσίες (`/services`), Σεμινάρια, 
 
 ## 6. Εκκρεμότητες
 
-1. **Οριστική διαγραφή GitHub archived repos** (§3.3) — απαιτεί `delete_repo` scope.
+1. **GitHub archived repos:** παραμένουν read-only ως backup (§3.3) — καμία ενέργεια.
 2. **Blog dates:** `src/lib/blog.ts` → `date: null` και για τα 2 posts.
 3. **Custom domain:** το `dialogounoisis.gr` **δεν** χρησιμοποιείται. Αν χρειαστεί, σύνδεση DNS στο
    Vercel και `VITE_SITE_URL=https://dialogounoisis.gr`· αλλιώς canonical μένει το Vercel URL.
@@ -214,4 +214,4 @@ Live checks:
 - **2026-11-28** — Επαναφορά παλιών πορτρέτων (`hero-portrait`, `about-portrait`) από την παλιά
   έκδοση (commit `05b6329`) και deploy. Καθαρισμός: οριστική διαγραφή παλιών Vercel projects και
   τοπικών φακέλων, αφαίρεση alias `thought-path-pro-main`, canonical μόνο το
-  `https://dialogou-noisis.vercel.app`. Τα GitHub archived repos παραμένουν προς διαγραφή.
+  `https://dialogou-noisis.vercel.app`. Τα GitHub archived repos παραμένουν read-only ως backup.
