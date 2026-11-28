@@ -1,36 +1,33 @@
 import { createFileRoute } from "@tanstack/react-router";
 import {
   ArrowRight,
-  BookOpen,
   CalendarDays,
   Check,
   Clock,
-  FileText,
+  CreditCard,
+  Euro,
   Heart,
   HeartHandshake,
-  ListChecks,
   Mail,
   MessageCircle,
-  MessageSquare,
   Monitor,
   Phone,
   RefreshCw,
   ShieldCheck,
-  Sparkles,
   Wrench,
 } from "lucide-react";
 import { SITE } from "@/lib/site";
 import posterHero from "@/assets/seminar-poster-hero.jpg";
-import posterOne from "@/assets/seminar-poster-1.jpg";
-import posterTwo from "@/assets/seminar-poster-2.jpg";
-import posterFour from "@/assets/seminar-poster-4.jpg";
 
 const SEMINAR_URL = "https://goneas-stin-praxi.vercel.app";
 const REGISTER_URL = `${SEMINAR_URL}/#eggrafi`;
 
+const SEMINAR_PHONES = ["694 706 9309", "697 472 9784"];
+const SEMINAR_PHONE_TEL = ["+306947069309", "+306974729784"];
+
 const TITLE = `Γονέας στην Πράξη — Διαδικτυακό σεμινάριο | ${SITE.name}`;
 const DESCRIPTION =
-  "Διαδικτυακό σεμινάριο για γονείς: πρακτικά εργαλεία για σύνδεση, όρια και δύσκολες συμπεριφορές. Σάββατο 30 Ιανουαρίου 2027, 10:00–13:00, μέσω Zoom.";
+  "Βιωματικό διαδικτυακό σεμινάριο για γονείς παιδιών και εφήβων: συνειδητή γονεϊκότητα, επικοινωνία, όρια και σύνδεση. Σάββατο 6 Φεβρουαρίου 2027, 17:00–19:00, μέσω Zoom. Συμμετοχή 35€.";
 
 export const Route = createFileRoute("/seminaria")({
   head: () => ({
@@ -50,8 +47,8 @@ export const Route = createFileRoute("/seminaria")({
           "@type": "EducationEvent",
           name: "Γονέας στην Πράξη — Διαδικτυακό σεμινάριο",
           description: DESCRIPTION,
-          startDate: "2027-01-30T10:00:00+02:00",
-          endDate: "2027-01-30T13:00:00+02:00",
+          startDate: "2027-02-06T17:00:00+02:00",
+          endDate: "2027-02-06T19:00:00+02:00",
           eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
           eventStatus: "https://schema.org/EventScheduled",
           location: {
@@ -62,6 +59,12 @@ export const Route = createFileRoute("/seminaria")({
             "@type": "Organization",
             name: SITE.name,
             url: SITE.url,
+          },
+          offers: {
+            "@type": "Offer",
+            price: "35",
+            priceCurrency: "EUR",
+            url: REGISTER_URL,
           },
           url: `${SITE.url}/seminaria`,
         }),
@@ -117,26 +120,12 @@ const PILLARS = [
   },
 ];
 
-const MATERIALS = [
-  { icon: FileText, text: "Parenting Plan δικό του" },
-  { icon: BookOpen, text: "Workbook με τις ασκήσεις" },
-  { icon: ListChecks, text: "Daily Checklist" },
-  { icon: MessageSquare, text: "Φράσεις έτοιμες για χρήση" },
-  { icon: ShieldCheck, text: "Τεχνικές ορίων με σεβασμό" },
-  { icon: CalendarDays, text: "Σχέδιο για τις 7 πρώτες μέρες" },
-];
-
 const FACTS = [
-  { icon: CalendarDays, label: "Πότε", value: "Σάββατο 30 Ιανουαρίου 2027" },
+  { icon: CalendarDays, label: "Πότε", value: "Σάββατο 6 Φεβρουαρίου 2027" },
   { icon: Monitor, label: "Πού", value: "Online μέσω Zoom" },
-  { icon: Clock, label: "Διάρκεια", value: "3 ώρες · 10:00–13:00" },
-  { icon: Sparkles, label: "Περιλαμβάνει", value: "Parenting Plan, Workbook, Checklist, Ασκήσεις" },
-];
-
-const GALLERY = [
-  { src: posterOne, alt: "Αφίσα: Σου έχει συμβεί να σκεφτείς…" },
-  { src: posterTwo, alt: "Αφίσα: 7 μικρές στιγμές σύνδεσης" },
-  { src: posterFour, alt: "Αφίσα: Το αναλυτικό πρόγραμμα του σεμιναρίου" },
+  { icon: Clock, label: "Ώρα & διάρκεια", value: "17:00–19:00 · 2 ώρες" },
+  { icon: Euro, label: "Συμμετοχή", value: "35€" },
+  { icon: CreditCard, label: "Τρόποι πληρωμής", value: "IRIS · Τραπεζική κατάθεση · Revolut" },
 ];
 
 function SeminariaPage() {
@@ -145,26 +134,34 @@ function SeminariaPage() {
       <section className="relative overflow-hidden bg-secondary/40 py-16 md:py-24">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 md:px-8 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
-            <span className="eyebrow">Διαδικτυακό σεμινάριο για γονείς</span>
+            <span className="eyebrow">Διαδικτυακό σεμινάριο μέσω Zoom</span>
             <h1 className="mt-3 font-serif text-4xl leading-[1.05] tracking-[-0.02em] text-ink md:text-6xl">
               Γονέας στην <span className="text-primary">Πράξη</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              Δεν χρειάζεται να είσαι τέλειος γονιός. Χρειάζεται να μπορείς να συνδέεσαι με το παιδί
-              σου μέσα στην πραγματική ζωή.
+              Από τη γνώση στην καθημερινή σχέση με το παιδί. Ένα βιωματικό σεμινάριο για τη
+              συνειδητή γονεϊκότητα, την επικοινωνία, τα όρια και τη σύνδεση.
+            </p>
+            <p className="mt-2 text-sm font-medium text-primary">
+              Αφορά γονείς παιδιών και εφήβων.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-2">
               <span className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-foreground">
                 <CalendarDays className="h-3.5 w-3.5 text-primary" />
-                Σάββατο 30 Ιανουαρίου 2027
+                Σάββατο 6 Φεβρουαρίου 2027
+              </span>
+              <span className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-foreground">
+                <Clock className="h-3.5 w-3.5 text-primary" />
+                17:00–19:00
               </span>
               <span className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-foreground">
                 <Monitor className="h-3.5 w-3.5 text-primary" />
                 Online μέσω Zoom
               </span>
               <span className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-foreground">
-                <Clock className="h-3.5 w-3.5 text-primary" />3 ώρες · 10:00–13:00
+                <Euro className="h-3.5 w-3.5 text-primary" />
+                Συμμετοχή 35€
               </span>
             </div>
 
@@ -184,10 +181,12 @@ function SeminariaPage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-md border border-border bg-background px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-primary/40"
               >
-                Δες το αναλυτικό πρόγραμμα
+                Δες όλες τις πληροφορίες
               </a>
             </div>
-            <p className="mt-4 text-xs text-muted-foreground">Επί πληρωμή · Θέσεις περιορισμένες</p>
+            <p className="mt-4 text-xs text-muted-foreground">
+              Θέσεις περιορισμένες · Τηλέφωνα συμμετοχών: {SEMINAR_PHONES.join(" · ")}
+            </p>
           </div>
 
           <div className="mx-auto w-full max-w-sm">
@@ -256,48 +255,6 @@ function SeminariaPage() {
       </section>
 
       <section className="bg-background py-16 md:py-24">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 md:px-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <div className="mx-auto w-full max-w-sm">
-            <div className="overflow-hidden rounded-2xl border border-border shadow-[0_20px_60px_-25px_rgba(14,27,26,0.35)]">
-              <img
-                src={posterTwo}
-                alt="Αφίσα: 7 μικρές στιγμές σύνδεσης"
-                className="block h-auto w-full"
-                loading="lazy"
-              />
-            </div>
-          </div>
-
-          <div>
-            <span className="eyebrow">Τι θα πάρεις</span>
-            <h2 className="mt-3 font-serif text-3xl leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
-              Δεν θα φύγεις μόνο με σημειώσεις.
-            </h2>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-muted-foreground">
-              Η γνώση έχει αξία όταν μπορεί να εφαρμοστεί. Φεύγεις με υλικό που χρησιμοποιείς από
-              την επόμενη κιόλας μέρα.
-            </p>
-
-            <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-              {MATERIALS.map((item) => (
-                <li
-                  key={item.text}
-                  className="flex items-start gap-3 rounded-xl border border-border bg-secondary/30 p-4 text-sm text-foreground"
-                >
-                  <item.icon className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                  <span>{item.text}</span>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
-              Όλα σε ψηφιακή μορφή, με email τη Δευτέρα μετά το σεμινάριο. Δικά σου, δεν τα
-              παίρνουμε πίσω.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-secondary/40 py-16 md:py-24">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 md:px-8 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <span className="eyebrow">Πρακτικά</span>
@@ -316,11 +273,27 @@ function SeminariaPage() {
                 </div>
               ))}
             </div>
+
+            <div className="mt-6 rounded-2xl border border-border bg-secondary/30 p-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+                Εισηγήτρια
+              </p>
+              <p className="mt-2 font-serif text-lg text-ink">Ευδοκία Τίντζη Σαββιδάκη</p>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Κοινωνική Ψυχολόγος · Συνθετική Σύμβουλος Ψυχικής · Επόπτρια
+              </p>
+            </div>
           </div>
 
           <aside className="lg:sticky lg:top-24 lg:self-start">
             <div className="rounded-2xl border border-border bg-card p-6 shadow-sm md:p-8">
-              <h3 className="font-serif text-2xl text-ink">Κράτησε τη θέση σου</h3>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+                Κράτησε τη θέση σου
+              </p>
+              <div className="mt-2 flex items-baseline gap-2">
+                <span className="font-serif text-4xl text-ink">35€</span>
+                <span className="text-sm text-muted-foreground">συμμετοχή</span>
+              </div>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 Συμπλήρωσε τα στοιχεία σου για να κρατήσεις τη θέση σου. Θα λάβεις email με τις
                 λεπτομέρειες και οδηγίες πληρωμής.
@@ -336,14 +309,25 @@ function SeminariaPage() {
                 <ArrowRight className="h-4 w-4" />
               </a>
 
+              <div className="mt-5 rounded-xl bg-secondary/40 p-4 text-xs leading-relaxed text-muted-foreground">
+                <p className="font-semibold text-foreground">Τρόποι πληρωμής</p>
+                <p className="mt-1">IRIS · Τραπεζική κατάθεση · Revolut</p>
+              </div>
+
               <div className="mt-5 space-y-2 border-t border-border pt-5 text-sm">
-                <a
-                  href={`tel:${SITE.phonesTel[0]}`}
-                  className="flex items-center gap-2 text-muted-foreground hover:text-primary"
-                >
-                  <Phone className="h-4 w-4 text-primary" />
-                  {SITE.phones[0]}
-                </a>
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+                  Τηλέφωνα για συμμετοχές
+                </p>
+                {SEMINAR_PHONES.map((phone, i) => (
+                  <a
+                    key={phone}
+                    href={`tel:${SEMINAR_PHONE_TEL[i]}`}
+                    className="flex items-center gap-2 text-muted-foreground hover:text-primary"
+                  >
+                    <Phone className="h-4 w-4 text-primary" />
+                    {phone}
+                  </a>
+                ))}
                 <a
                   href={`mailto:${SITE.emails[0]}`}
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary"
@@ -357,53 +341,13 @@ function SeminariaPage() {
         </div>
       </section>
 
-      <section className="bg-background py-16 md:py-24">
-        <div className="mx-auto max-w-6xl px-4 md:px-8">
-          <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-            <div className="max-w-xl">
-              <span className="eyebrow">Το σεμινάριο σε εικόνες</span>
-              <h2 className="mt-3 font-serif text-3xl leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
-                Μικρές στιγμές. Μεγάλη σημασία.
-              </h2>
-            </div>
-            <a
-              href={SEMINAR_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
-            >
-              Όλες οι πληροφορίες <ArrowRight className="h-4 w-4" />
-            </a>
-          </div>
-
-          <div className="mt-10 grid gap-5 sm:grid-cols-3">
-            {GALLERY.map((image) => (
-              <a
-                key={image.alt}
-                href={REGISTER_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
-              >
-                <img
-                  src={image.src}
-                  alt={image.alt}
-                  className="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
-                  loading="lazy"
-                />
-              </a>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="bg-secondary/40 py-16 md:py-20">
         <div className="mx-auto max-w-3xl px-4 text-center md:px-8">
           <h2 className="font-serif text-3xl leading-[1.15] tracking-[-0.02em] text-ink md:text-4xl">
             Η γονεϊκότητα δεν είναι τελειότητα. Είναι σχέση.
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted-foreground">
-            Σάββατο 30 Ιανουαρίου 2027, 10:00–13:00, online μέσω Zoom.
+            Σάββατο 6 Φεβρουαρίου 2027, 17:00–19:00, online μέσω Zoom · Συμμετοχή 35€.
           </p>
           <a
             href={REGISTER_URL}

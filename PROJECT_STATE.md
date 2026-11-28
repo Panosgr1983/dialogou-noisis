@@ -231,5 +231,8 @@ Live checks:
   και φωτογραφία Εύης), τοπικό sync στο `a2b9e57`. Αποσύρθηκε το παλιό `dialogounoisis`
   (Vercel delete, GitHub archive, local delete).
 - **2026-11-28** — `/seminaria`: αντικατάσταση της γενικής σελίδας με native landing «Γονέας στην
-  Πράξη» (posters, πρόγραμμα, τι παίρνεις, πρακτικά, CTA) προς το seminar
+  Πράξη» (poster, πρόγραμμα, πρακτικά, CTA) προς το seminar
   (`https://goneas-stin-praxi.vercel.app/#eggrafi`).
+- **2026-11-28** — `/seminaria`: διόρθωση στοιχείων από το σωστό poster — Σάββατο 6 Φεβρουαρίου
+  2027, 17:00–19:00, συμμετοχή 35€, πληρωμή IRIS/τραπεζική κατάθεση/Revolut, τηλέφωνα συμμετοχών
+  694 706 9309 & 697 472 9784. Αφαίρεση παλιών posters/gallery.
